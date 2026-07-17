@@ -5,9 +5,9 @@
 
 ## **⚙️ Datos necesarios y obligatorios a completar.**
 
-* **APELLIDO, NOMBRE**:  
-* **COMISIÓN**:  
-* **DNI**:
+* **APELLIDO, NOMBRE**:  Laurenti Christian
+* **COMISIÓN**:  3
+* **DNI**: 40535546
 
 ## **📝 Consideraciones Iniciales y Criterio de Evaluación.**
 
